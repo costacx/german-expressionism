@@ -1,0 +1,88 @@
+# German Expressionism
+
+**An animation skill for AI agents in the style of 1920s German expressionist cinema.** Painted streets where no wall stands straight, light with points, shadows larger than their owners, title cards and a worn black-and-white film. All in code: no image generator and no footage.
+
+<p align="center"><img src="media/demo.webp" width="300" alt="A crooked street stands up like a folding stage. A robot in a long coat crosses it on tiptoe, its shadow tries to frighten it, and the robot frightens the shadow"></p>
+
+<p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
+
+<p align="center"><img src="media/storyboard.jpg" width="800" alt="Ten frames of the example video"></p>
+
+The storyboard reads from left to right, top row first. A title card opens the film. A street stands up like a folding stage, and a light with points falls on the floor. A robot crosses on tiptoe with its shadow behind. The robot stops, and the shadow does not. In the second row the shadow grows claws and teeth, a title card says "BOO!", and it is the robot who says it. The shadow runs away, the robot is proud, and the signature comes in a burst of light.
+
+## Install
+
+```bash
+npx skills add costacx/german-expressionism
+```
+
+Or copy `skills/german-expressionism/` into your agent's skills folder. In the Claude app, zip that folder and upload it as a skill.
+
+## Ask for it
+
+> Use the german-expressionism skill. Vertical 5-second video for an escape room: a crooked house stands up on a hill, its door opens, light with points comes out, and a shadow with it. Title: "ONE HOUR TO GET OUT".
+
+> Use the german-expressionism skill. A patient sees the giant shadow of a monster on the wall. It comes nearer, and it is only a small dentist with a toothbrush. Title card: "SEE? IT WAS NOTHING". End with our name and phone.
+
+More prompts, and a step-by-step guide, in the [mini manual](skills/german-expressionism/MANUAL.md).
+
+## What it does
+
+- **Painted scenery:** walls, roofs, steps and windows with brush marks and a thick outline.
+- **Sets that stand up** from the floor, piece by piece.
+- **Light with points,** painted on the ground, and lamps that glow and fail.
+- **Shadows that act:** they obey, they stop obeying, they grow a face, they run away.
+- **Characters with joints,** white hands and eyes that say it all.
+- **Title cards and iris,** as in silent films.
+- **An old film:** grain, dust, scratches and a light that trembles, as worn as you want.
+- **MP4 export** in any size, with organ, cello, piano and projector.
+
+## Frames
+
+| | | |
+|---|---|---|
+| ![The shadow grows claws and teeth, and the robot is scared](media/frame-1.jpg) | ![The robot says boo and the shadow is frightened](media/frame-2.jpg) | ![The signature in a burst of light](media/frame-3.jpg) |
+
+## Try it without an agent
+
+You need Python, Chrome and ffmpeg.
+
+```bash
+pip install -r skills/german-expressionism/scripts/requirements.txt
+python3 skills/german-expressionism/scripts/capture.py skills/german-expressionism/assets sheet   # contact sheet
+python3 skills/german-expressionism/scripts/capture.py skills/german-expressionism/assets video   # 1080x1920 MP4
+```
+
+To play it live, without sound, run `python3 -m http.server -d skills/german-expressionism/assets` and open `http://localhost:8000`.
+
+## More animation skills
+
+| Skill | Look |
+|---|---|
+| [claymation](https://github.com/costacx/claymation) | plasticine sculpted by hand, fingerprints included |
+| [cubism](https://github.com/costacx/cubism) | front and profile at once, in bold colour planes |
+| [linocut](https://github.com/costacx/linocut) | white cuts carved into black ink |
+| [pixel-art](https://github.com/costacx/pixel-art) | a true 180x320 grid, dithering and sprites |
+| [needle-felting](https://github.com/costacx/needle-felting) | soft wool, fuzzy edges and felt leaves |
+| [cardboard](https://github.com/costacx/cardboard) | boxes, tape and corrugated edges in 3D |
+| [wooden-puppets](https://github.com/costacx/wooden-puppets) | carved blocks, chipped paint and twisted cord |
+| [embroidery](https://github.com/costacx/embroidery) | satin stitch, frayed patches and a needle that sews |
+| [cutout](https://github.com/costacx/cutout) | magazine cuttings, halftone dots and ransom-note letters |
+| [origami](https://github.com/costacx/origami) | sheets that really fold, cranes and pleated forests |
+| [surrealism](https://github.com/costacx/surrealism) | melting shapes, impossible objects and old varnish |
+| [post-impressionism](https://github.com/costacx/post-impressionism) | thick strokes that follow a current, painted live |
+| [pop-art](https://github.com/costacx/pop-art) | thick ink, dot screens and a big "POW!" |
+| [bauhaus](https://github.com/costacx/bauhaus) | circles, squares and triangles that build a poster |
+| [ukiyo-e](https://github.com/costacx/ukiyo-e) | a Japanese print, made colour by colour, that comes alive |
+| [rubber-hose](https://github.com/costacx/rubber-hose) | a 1930s cartoon, with its worn film and its own band |
+| [watercolor](https://github.com/costacx/watercolor) | a storybook page that takes colour where drops fall |
+| [charcoal](https://github.com/costacx/charcoal) | a raw drawing that remembers every former pose |
+| [shadow-puppetry](https://github.com/costacx/shadow-puppetry) | leather lace, a trembling flame and soft shadows |
+
+They install the same way: `npx skills add costacx/<name>`.
+
+## Credits
+
+Made by Ricardo Xalma, [CostaCX](https://costacx.com).
+
+MIT licensed. See [NOTICE](NOTICE.md) for the font and the CostaCX brand.
